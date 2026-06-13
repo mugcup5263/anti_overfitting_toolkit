@@ -1,0 +1,11 @@
+README.md
+setup.py
+anti_overfit_kit/__init__.py
+anti_overfit_kit/augmentations.py
+anti_overfit_kit/early_stopper.py
+anti_overfit_kit/regularizers.py
+anti_overfit_kit.egg-info/PKG-INFO
+anti_overfit_kit.egg-info/SOURCES.txt
+anti_overfit_kit.egg-info/dependency_links.txt
+anti_overfit_kit.egg-info/requires.txt
+anti_overfit_kit.egg-info/top_level.txt
